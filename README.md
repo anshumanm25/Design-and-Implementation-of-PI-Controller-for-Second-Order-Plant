@@ -1,4 +1,4 @@
-# Design and Implementation of a PI Controller for a Second-Order Plant
+## Design and Implementation of a PI Controller for a Second-Order Plant
 
 An analogue control-systems project focused on the design, simulation, and performance evaluation of a **Proportional–Integral (PI) controller** for a second-order plant. The project demonstrates closed-loop feedback control using operational-amplifier circuits and compares the response of proportional, integral, and combined PI control actions.
 
